@@ -87,6 +87,8 @@ window.render = t => {
   if (li !== lastLine) {
     lastLine = li;
     capEl.innerHTML = li < 0 || TL.lines[li].hide ? '' : TL.lines[li].words.map(w => `<span>${esc(w.w)}</span> `).join('');
+    const longest = li < 0 ? 0 : Math.max(...TL.lines[li].words.map(w => w.w.length));
+    capEl.style.fontSize = Math.min(36, Math.floor(36 * 17 / Math.max(17, longest))) + 'px';
   }
   if (li >= 0 && !TL.lines[li].hide) {
     const ws = TL.lines[li].words, sp = capEl.children;

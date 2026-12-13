@@ -854,7 +854,7 @@
    },
    {
     "text": "Pide que marque asterisco, almohadilla, cero, seis, almohadilla. Sale el IMEI.",
-    "cap": "Pide que marque *#06#. Sale el IMEI.",
+    "cap": "Pide que marque ✱#06#. Sale el IMEI.",
     "scene": {
      "type": "say",
      "kick": "Paso 1",

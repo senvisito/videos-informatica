@@ -96,7 +96,7 @@ V = [
    CTA]},
  {"id": "c14_movil_segunda_mano", "badge": "🎁 TRUCO DE NAVIDAD", "color": T, "say": [
    {"text": "¿Vas a comprar un móvil de segunda mano para regalar? Comprueba esto.", "scene": {"type": "hook", "emoji": "📱🔍", "text": "Móvil de segunda mano: *mira esto*"}},
-   {"text": "Pide que marque asterisco, almohadilla, cero, seis, almohadilla. Sale el IMEI.", "cap": "Pide que marque *#06#. Sale el IMEI.", "scene": {"type": "say", "kick": "Paso 1", "text": "Marca *✱#06#* y sale el IMEI", "emoji": "☎️"}},
+   {"text": "Pide que marque asterisco, almohadilla, cero, seis, almohadilla. Sale el IMEI.", "cap": "Pide que marque ✱#06#. Sale el IMEI.", "scene": {"type": "say", "kick": "Paso 1", "text": "Marca *✱#06#* y sale el IMEI", "emoji": "☎️"}},
    {"text": "Que la caja o la factura tengan el mismo IMEI, y que no tenga ninguna cuenta de Google o Apple puesta. Si no, se queda bloqueado.", "scene": L("Antes de pagar", [("ok", "Mismo IMEI en caja o factura", .1), ("ok", "Sin cuenta Google/Apple puesta", 2.4)])},
    {"text": "Pruébalo en persona antes de pagar.", "scene": {"type": "say", "text": "Pruébalo *en persona*", "emoji": "🤝"}},
    CTA]},
