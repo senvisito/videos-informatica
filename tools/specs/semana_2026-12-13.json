@@ -1,0 +1,1043 @@
+[
+ {
+  "id": "c01_correos_quiz",
+  "badge": "¿ESTAFA O REAL? #1",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Te llega este SMS.",
+    "scene": {
+     "type": "msg",
+     "from": "Correos",
+     "text": "Tu paquete está retenido. Paga 1,99 € de gastos de envío aquí: [correos-envio.info/pago]"
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Es una estafa.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA"
+    }
+   },
+   {
+    "text": "Correos no cobra por SMS, el enlace no es su web, y te meten prisa.",
+    "scene": {
+     "type": "list",
+     "kick": "Las pistas",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Te piden pagar por SMS",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "El enlace no es *correos.es*",
+       "at": 1.3
+      },
+      {
+       "mark": "3",
+       "text": "Te meten prisa",
+       "at": 2.6
+      }
+     ]
+    }
+   },
+   {
+    "text": "Si ya pagaste, llama a tu banco y bloquea la tarjeta.",
+    "scene": {
+     "type": "say",
+     "kick": "¿Ya pagaste?",
+     "text": "Llama al banco y *bloquea la tarjeta*",
+     "emoji": "📞"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c02_famosos_falsos",
+  "badge": "🚨 ALERTA ESTAFA",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Has visto a un famoso de la tele recomendando invertir para ganar miles de euros?",
+    "scene": {
+     "type": "hook",
+     "emoji": "📺💸",
+     "text": "Un famoso te dice que *inviertas*…"
+    }
+   },
+   {
+    "text": "Es falso. Copian su cara y su voz con inteligencia artificial.",
+    "scene": {
+     "type": "say",
+     "kick": "Es falso",
+     "text": "Cara y voz copiadas con *IA*",
+     "emoji": "🤖"
+    }
+   },
+   {
+    "text": "Te llevan a una web que parece un periódico, y te piden un primer pago de doscientos cincuenta euros.",
+    "cap": "Te llevan a una web que parece un periódico, y te piden un primer pago de 250 €.",
+    "scene": {
+     "type": "list",
+     "kick": "Cómo funciona",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Anuncio con un famoso",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Web que imita un periódico",
+       "at": 1.6
+      },
+      {
+       "mark": "3",
+       "text": "Te piden *250 €* para empezar",
+       "at": 3.4
+      }
+     ]
+    }
+   },
+   {
+    "text": "Luego te llama un asesor, y el dinero no vuelve nunca.",
+    "scene": {
+     "type": "say",
+     "text": "Te llama un *asesor*… y el dinero no vuelve",
+     "emoji": "📞"
+    }
+   },
+   {
+    "text": "Ningún famoso te va a hacer rico por un anuncio.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA",
+     "text": "Ningún famoso te hará rico por un anuncio"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c03_loteria",
+  "badge": "🎄 ESTAFA DE NAVIDAD",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "Te llega un mensaje: ¡enhorabuena, tu décimo ha sido premiado!",
+    "scene": {
+     "type": "msg",
+     "from": "Lotería de Navidad",
+     "text": "¡Enhorabuena! Tu décimo ha sido premiado con 5.000 €. Para cobrarlo paga la tasa de gestión aquí: [premios-loteria.top]"
+    }
+   },
+   {
+    "text": "Para cobrar, te piden pagar una tasa. Es una estafa.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA",
+     "text": "Para cobrar *nunca* se paga"
+    }
+   },
+   {
+    "text": "Los premios se cobran en el banco o en la administración, y nunca hay que pagar para cobrarlos.",
+    "scene": {
+     "type": "list",
+     "kick": "Cómo se cobra de verdad",
+     "items": [
+      {
+       "mark": "ok",
+       "text": "En el banco o la administración",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Sin pagar nada para cobrar",
+       "at": 2.4
+      }
+     ]
+    }
+   },
+   {
+    "text": "Comprueba tu número en la web oficial de Loterías, y no compres décimos en webs que no conoces.",
+    "scene": {
+     "type": "say",
+     "text": "Comprueba el número en *la web oficial*",
+     "emoji": "🎟️"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c04_amazon_quiz",
+  "badge": "¿ESTAFA O REAL? #2",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Te llega este mensaje.",
+    "scene": {
+     "type": "msg",
+     "from": "Amazon",
+     "text": "Pedido confirmado: iPhone 16 Pro, 1.299 €. Si no lo has pedido tú, llama ya al [+34 9XX XXX XXX]"
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Estafa.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA"
+    }
+   },
+   {
+    "text": "Quieren que llames tú. Al otro lado, un falso empleado te pide instalar un programa, o los datos del banco.",
+    "scene": {
+     "type": "list",
+     "kick": "La trampa",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Un pedido caro que no hiciste",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Te piden que *llames tú*",
+       "at": 1.2
+      },
+      {
+       "mark": "3",
+       "text": "Programa o datos del banco",
+       "at": 3.0
+      }
+     ]
+    }
+   },
+   {
+    "text": "Mira tus pedidos tú mismo en la app, y nunca llames al número del mensaje.",
+    "scene": {
+     "type": "say",
+     "kick": "Qué hacer",
+     "text": "Mira tus pedidos *en la app*",
+     "emoji": "📱"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c05_trabajo_likes",
+  "badge": "🚨 ALERTA ESTAFA",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "Te escriben por WhatsApp: gana dinero desde casa dando likes a vídeos.",
+    "scene": {
+     "type": "msg",
+     "app": "WhatsApp",
+     "from": "+44 7XXX XXXXXX",
+     "text": "Hola 😊 Buscamos personas para dar like a vídeos de YouTube. Ganas 50-200 € al día desde casa. ¿Te interesa?"
+    }
+   },
+   {
+    "text": "Al principio te pagan unos euros de verdad, para que confíes.",
+    "scene": {
+     "type": "say",
+     "text": "Al principio *te pagan* de verdad…",
+     "emoji": "💶"
+    }
+   },
+   {
+    "text": "Luego te piden invertir para tareas mejor pagadas. Y ahí lo pierdes todo.",
+    "scene": {
+     "type": "say",
+     "text": "…luego te piden *invertir*. Y lo pierdes todo",
+     "emoji": "📉"
+    }
+   },
+   {
+    "text": "Nadie paga por dar likes.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA",
+     "text": "Nadie paga por dar likes"
+    }
+   },
+   {
+    "text": "No contestes, bloquea y denuncia el número.",
+    "scene": {
+     "type": "list",
+     "kick": "Qué hacer",
+     "items": [
+      {
+       "mark": "no",
+       "text": "No contestes",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Bloquea y denuncia",
+       "at": 1.0
+      }
+     ]
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c06_movil_abuelos",
+  "badge": "🎁 TRUCO DE NAVIDAD",
+  "color": "#3a240d",
+  "say": [
+   {
+    "text": "¿Le regalas un móvil a tus abuelos estas Navidades? Déjaselo así.",
+    "scene": {
+     "type": "hook",
+     "emoji": "🎁👵",
+     "text": "El móvil de los abuelos, *bien configurado*"
+    }
+   },
+   {
+    "text": "Uno: letra grande, en Ajustes, Pantalla, Tamaño de letra.",
+    "scene": {
+     "type": "say",
+     "kick": "Paso 1",
+     "text": "Letra *grande*",
+     "emoji": "🔠"
+    }
+   },
+   {
+    "text": "Dos: los contactos de la familia, con foto, en la pantalla de inicio.",
+    "scene": {
+     "type": "say",
+     "kick": "Paso 2",
+     "text": "La familia con foto *en el inicio*",
+     "emoji": "👨‍👩‍👧"
+    }
+   },
+   {
+    "text": "Tres: comparte su ubicación con la familia, por si se pierden.",
+    "scene": {
+     "type": "say",
+     "kick": "Paso 3",
+     "text": "Ubicación *compartida*",
+     "emoji": "📍"
+    }
+   },
+   {
+    "text": "Y cuatro: tu número como contacto de emergencia.",
+    "scene": {
+     "type": "say",
+     "kick": "Paso 4",
+     "text": "Tu número como *contacto de emergencia*",
+     "emoji": "🆘"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c07_hacienda_quiz",
+  "badge": "¿ESTAFA O REAL? #3",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Mensaje de Hacienda.",
+    "scene": {
+     "type": "msg",
+     "from": "AEAT",
+     "text": "Tiene una devolución pendiente de 312,45 €. Confirme sus datos bancarios antes de 24 h: [aeat-devolucion.com]"
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Estafa.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA"
+    }
+   },
+   {
+    "text": "Hacienda no te pide los datos del banco por SMS, no te mete prisa, y su web es agenciatributaria punto gob punto es.",
+    "cap": "Hacienda no te pide los datos del banco por SMS, no te mete prisa, y su web es agenciatributaria.gob.es",
+    "scene": {
+     "type": "list",
+     "kick": "Las pistas",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Te piden datos del banco",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Prisa: *24 horas*",
+       "at": 2.0
+      },
+      {
+       "mark": "3",
+       "text": "No es *agenciatributaria.gob.es*",
+       "at": 3.3
+      }
+     ]
+    }
+   },
+   {
+    "text": "Pásaselo a quien haga la renta en tu casa.",
+    "scene": {
+     "type": "say",
+     "text": "Pásaselo a quien *haga la renta*",
+     "emoji": "🧾"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c08_regalos_online",
+  "badge": "🎁 COMPRAS DE NAVIDAD",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Compras los regalos por internet? Mira esto antes de pagar.",
+    "scene": {
+     "type": "hook",
+     "emoji": "🛍️🎁",
+     "text": "Antes de pagar un regalo *online*…"
+    }
+   },
+   {
+    "text": "Desconfía si el precio es demasiado bueno, si solo te dejan pagar por transferencia o Bizum, o si la tienda no tiene opiniones ni dirección.",
+    "scene": {
+     "type": "list",
+     "kick": "Tienda falsa si…",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Precio *demasiado bueno*",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Solo transferencia o Bizum",
+       "at": 2.0
+      },
+      {
+       "mark": "3",
+       "text": "Sin opiniones ni dirección",
+       "at": 4.2
+      }
+     ]
+    }
+   },
+   {
+    "text": "Paga con tarjeta o PayPal: si es una estafa, puedes reclamar.",
+    "scene": {
+     "type": "say",
+     "text": "Paga con *tarjeta o PayPal*",
+     "emoji": "💳"
+    }
+   },
+   {
+    "text": "Guárdalo para cuando compres.",
+    "scene": {
+     "type": "say",
+     "text": "*Guárdalo* para cuando compres",
+     "emoji": "🔖"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c09_netflix_quiz",
+  "badge": "¿ESTAFA O REAL? #4",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Te llega este correo.",
+    "scene": {
+     "type": "msg",
+     "app": "Correo",
+     "from": "Netflix",
+     "text": "Tu suscripción se ha suspendido por un problema con el pago. Actualiza tu tarjeta en 48 h: [netflix-cuenta-pago.com]"
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Estafa.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA"
+    }
+   },
+   {
+    "text": "No pinches el enlace. Abre tú la app de Netflix, y mira si de verdad hay algún aviso.",
+    "scene": {
+     "type": "list",
+     "kick": "Qué hacer",
+     "items": [
+      {
+       "mark": "no",
+       "text": "No pinches el enlace",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Abre *tú* la app",
+       "at": 1.4
+      },
+      {
+       "mark": "ok",
+       "text": "¿Sin aviso? Era falso",
+       "at": 3.0
+      }
+     ]
+    }
+   },
+   {
+    "text": "Esto vale para cualquier suscripción: Netflix, Spotify o Disney.",
+    "scene": {
+     "type": "say",
+     "text": "Vale para *cualquier* suscripción",
+     "emoji": "📺"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c10_google_quiz",
+  "badge": "¿ESTAFA O REAL? #5",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Te llega este aviso de Google.",
+    "scene": {
+     "type": "msg",
+     "app": "Correo",
+     "from": "Google",
+     "text": "Alerta de seguridad: nuevo inicio de sesión en un dispositivo Windows. Si no has sido tú, revisa la actividad."
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Ojo, puede ser real.",
+    "scene": {
+     "type": "verdict",
+     "word": "¿REAL?",
+     "kind": "warn",
+     "text": "Puede ser real… o una copia"
+    }
+   },
+   {
+    "text": "Google sí manda estos avisos. Pero los estafadores los copian.",
+    "scene": {
+     "type": "say",
+     "text": "Google *sí* los manda… y los estafadores *los copian*",
+     "emoji": "🎭"
+    }
+   },
+   {
+    "text": "Así que no pinches: entra tú en tu cuenta de Google, en Seguridad, y mira la actividad reciente.",
+    "scene": {
+     "type": "list",
+     "kick": "Lo seguro",
+     "items": [
+      {
+       "mark": "no",
+       "text": "No pinches el aviso",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Entra *tú* en tu cuenta",
+       "at": 1.3
+      },
+      {
+       "mark": "ok",
+       "text": "Seguridad › Actividad reciente",
+       "at": 3.0
+      }
+     ]
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c11_falso_tecnico_casa",
+  "badge": "🚨 ALERTA ESTAFA",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "Llaman a tu puerta: vengo de la compañía a revisar el router.",
+    "scene": {
+     "type": "hook",
+     "emoji": "🚪🔧",
+     "text": "\"Vengo a revisar *el router*\""
+    }
+   },
+   {
+    "text": "Si no lo has pedido tú, no abras.",
+    "scene": {
+     "type": "say",
+     "kick": "Cuidado",
+     "text": "Si no lo has pedido, *no abras*",
+     "emoji": "✋"
+    }
+   },
+   {
+    "text": "Las compañías avisan antes, y el técnico lleva identificación. Si dudas, llama tú al número oficial de tu compañía.",
+    "scene": {
+     "type": "list",
+     "kick": "Antes de abrir",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Las compañías avisan antes",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Pide su identificación",
+       "at": 1.8
+      },
+      {
+       "mark": "3",
+       "text": "Llama *tú* a tu compañía",
+       "at": 3.4
+      }
+     ]
+    }
+   },
+   {
+    "text": "Pásaselo a tus abuelos: son los que más visitas falsas reciben.",
+    "scene": {
+     "type": "say",
+     "text": "Pásaselo a *tus abuelos*",
+     "emoji": "👵👴"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c12_google_fotos",
+  "badge": "📸 TRUCO DE NAVIDAD",
+  "color": "#3a240d",
+  "say": [
+   {
+    "text": "¿Móvil lleno justo antes de las fotos de Navidad?",
+    "scene": {
+     "type": "hook",
+     "emoji": "📸📱",
+     "text": "¿Móvil *lleno* antes de Navidad?"
+    }
+   },
+   {
+    "text": "Si usas Google Fotos, hay un botón que casi nadie usa.",
+    "scene": {
+     "type": "say",
+     "text": "Un botón que *casi nadie usa*",
+     "emoji": "✨"
+    }
+   },
+   {
+    "text": "Abre Google Fotos, toca tu foto de perfil, y pulsa Liberar espacio.",
+    "scene": {
+     "type": "list",
+     "kick": "Así",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Google Fotos › tu foto de perfil",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "*Liberar espacio*",
+       "at": 2.2
+      }
+     ]
+    }
+   },
+   {
+    "text": "Borra del móvil las fotos que ya tienen copia en la nube. No pierdes ninguna.",
+    "scene": {
+     "type": "say",
+     "text": "Siguen en la nube: *no pierdes ninguna*",
+     "emoji": "☁️"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c13_voz_clonada_quiz",
+  "badge": "¿ESTAFA O REAL? #6",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Te llama tu hijo llorando: he tenido un accidente, necesito dinero ya.",
+    "scene": {
+     "type": "hook",
+     "emoji": "📞😢",
+     "text": "\"Mamá, he tenido un accidente… necesito dinero *ya*\""
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Puede ser una estafa, con su voz clonada por inteligencia artificial.",
+    "scene": {
+     "type": "verdict",
+     "word": "ESTAFA",
+     "text": "Su voz, *clonada con IA*"
+    }
+   },
+   {
+    "text": "Les bastan unos segundos de un vídeo suyo para copiar la voz.",
+    "scene": {
+     "type": "say",
+     "text": "Bastan *unos segundos* de vídeo",
+     "emoji": "🤖"
+    }
+   },
+   {
+    "text": "Cuelga, y llámale tú a su número. Y pactad una palabra secreta en la familia.",
+    "scene": {
+     "type": "list",
+     "kick": "Qué hacer",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Cuelga y *llámale tú*",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Palabra secreta de familia",
+       "at": 1.8
+      }
+     ]
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c14_movil_segunda_mano",
+  "badge": "🎁 TRUCO DE NAVIDAD",
+  "color": "#3a240d",
+  "say": [
+   {
+    "text": "¿Vas a comprar un móvil de segunda mano para regalar? Comprueba esto.",
+    "scene": {
+     "type": "hook",
+     "emoji": "📱🔍",
+     "text": "Móvil de segunda mano: *mira esto*"
+    }
+   },
+   {
+    "text": "Pide que marque asterisco, almohadilla, cero, seis, almohadilla. Sale el IMEI.",
+    "cap": "Pide que marque *#06#. Sale el IMEI.",
+    "scene": {
+     "type": "say",
+     "kick": "Paso 1",
+     "text": "Marca *✱#06#* y sale el IMEI",
+     "emoji": "☎️"
+    }
+   },
+   {
+    "text": "Que la caja o la factura tengan el mismo IMEI, y que no tenga ninguna cuenta de Google o Apple puesta. Si no, se queda bloqueado.",
+    "scene": {
+     "type": "list",
+     "kick": "Antes de pagar",
+     "items": [
+      {
+       "mark": "ok",
+       "text": "Mismo IMEI en caja o factura",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Sin cuenta Google/Apple puesta",
+       "at": 2.4
+      }
+     ]
+    }
+   },
+   {
+    "text": "Pruébalo en persona antes de pagar.",
+    "scene": {
+     "type": "say",
+     "text": "Pruébalo *en persona*",
+     "emoji": "🤝"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c15_multa_qr_quiz",
+  "badge": "¿ESTAFA O REAL? #7",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "¿Estafa o real? Encuentras una multa en el parabrisas, con un código QR para pagar.",
+    "scene": {
+     "type": "hook",
+     "emoji": "🚗🧾",
+     "text": "Una *multa* con QR en el parabrisas"
+    }
+   },
+   {
+    "pause": 3,
+    "scene": {
+     "type": "poll"
+    }
+   },
+   {
+    "text": "Ojo: hay multas falsas con QR, que llevan a webs para robarte la tarjeta.",
+    "scene": {
+     "type": "verdict",
+     "word": "OJO",
+     "kind": "warn",
+     "text": "Hay multas *falsas* con QR"
+    }
+   },
+   {
+    "text": "No pagues desde el QR. Entra tú en la web oficial de tu ayuntamiento, y busca la multa por su número.",
+    "scene": {
+     "type": "list",
+     "kick": "Lo seguro",
+     "items": [
+      {
+       "mark": "no",
+       "text": "No pagues desde el QR",
+       "at": 0.1
+      },
+      {
+       "mark": "ok",
+       "text": "Entra *tú* en la web oficial",
+       "at": 1.5
+      },
+      {
+       "mark": "ok",
+       "text": "Busca la multa por su número",
+       "at": 3.4
+      }
+     ]
+    }
+   },
+   {
+    "text": "Pásaselo a quien conduzca.",
+    "scene": {
+     "type": "say",
+     "text": "Pásaselo a *quien conduzca*",
+     "emoji": "🚗"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c16_top5_navidad",
+  "badge": "🎄 GUÁRDALO",
+  "color": "#3a0d14",
+  "say": [
+   {
+    "text": "Las cinco estafas de estas Navidades. Guárdalo.",
+    "scene": {
+     "type": "hook",
+     "emoji": "🎄🚨",
+     "text": "Las *5 estafas* de esta Navidad"
+    }
+   },
+   {
+    "text": "El paquete retenido por SMS. El premio de lotería que hay que pagar. El famoso que te hace invertir. El pedido caro que no hiciste. Y la voz clonada de un familiar.",
+    "scene": {
+     "type": "list",
+     "kick": "Top 5",
+     "items": [
+      {
+       "mark": "1",
+       "text": "Paquete retenido por SMS",
+       "at": 0.1
+      },
+      {
+       "mark": "2",
+       "text": "Premio de lotería con tasa",
+       "at": 2.0
+      },
+      {
+       "mark": "3",
+       "text": "Famosos que invierten",
+       "at": 4.0
+      },
+      {
+       "mark": "4",
+       "text": "Pedido caro que no hiciste",
+       "at": 5.8
+      },
+      {
+       "mark": "5",
+       "text": "Voz clonada de un familiar",
+       "at": 7.8
+      }
+     ]
+    }
+   },
+   {
+    "text": "La regla de oro: nunca pagues ni des datos desde un mensaje. Entra tú.",
+    "scene": {
+     "type": "say",
+     "kick": "La regla de oro",
+     "text": "Nunca pagues desde *un mensaje*",
+     "emoji": "🥇"
+    }
+   },
+   {
+    "text": "Pásaselo a tu familia.",
+    "scene": {
+     "type": "say",
+     "text": "Pásaselo a *tu familia*",
+     "emoji": "👨‍👩‍👧‍👦"
+    }
+   },
+   {
+    "text": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de Valencia en trabajillos punto civicloud punto es.",
+    "cap": "¿Problemas con el móvil o el ordenador? Te ayudan técnicos de València en trabajillos.civicloud.es",
+    "scene": {
+     "type": "cta"
+    }
+   }
+  ]
+ }
+]
